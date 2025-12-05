@@ -1,4 +1,6 @@
-# HSL Map Style
+# Hekinav Map Style
+
+Forked from [HSL Map Style](https://github.com/HSLdevcom/hsl-map-style)
 
 This is the main vector style for maps used throughout HSL's internal and external services. It's Mapbox / Maplibre -compatible and customizable depending on your needs by toggling the layers.
 
